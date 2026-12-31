@@ -7,7 +7,7 @@
 Taybad, Razavi Khorasan, Iran
 
 [![Website](https://img.shields.io/badge/Website-amirghassemi.ir-0A0A0C?style=flat-square&logo=googlechrome&logoColor=C6A87C)](https://amirghassemi.ir)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amir%20Ghassemi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-ghassemi-1b5690321/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amir%20Ghassemi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theamirghassemi/)
 [![Telegram](https://img.shields.io/badge/Telegram-@the__Amir__Ghassemi-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/the_Amir_Ghassemi)
 [![Instagram](https://img.shields.io/badge/Instagram-@the.amir.ghassemi-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/the.amir.ghassemi/)
 [![Email](https://img.shields.io/badge/Email-contact@amirghassemi.ir-0A0A0C?style=flat-square&logo=maildotru&logoColor=C6A87C)](mailto:contact@amirghassemi.ir)
@@ -49,5 +49,5 @@ Open to international collaborations, trade partnerships, and strategic advisory
 
 - Website: [amirghassemi.ir](https://amirghassemi.ir)
 - Email: [contact@amirghassemi.ir](mailto:contact@amirghassemi.ir)
-- LinkedIn: [linkedin.com/in/amir-ghassemi-1b5690321](https://www.linkedin.com/in/amir-ghassemi-1b5690321/)
+- LinkedIn: [linkedin.com/in/theamirghassemi](https://www.linkedin.com/in/theamirghassemi/)
 - Telegram: [@the_Amir_Ghassemi](https://t.me/the_Amir_Ghassemi)
