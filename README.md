@@ -36,6 +36,14 @@ Operating at the intersection of **international logistics**, **commercial law**
 
 ---
 
+### Selected Web3 Repositories
+
+- **[evm-wallet-checker](https://github.com/TheAmirGhassemi/evm-wallet-checker)** — Zero-dependency CLI to inspect EVM balances, nonces, and contract status across Ethereum, Base, Arbitrum, Optimism, and Ink Chain.
+- **[defi-risk-checklist](https://github.com/TheAmirGhassemi/defi-risk-checklist)** — Structured DeFi due-diligence & risk-assessment framework with interactive web checklist and JSON criteria.
+- **[web3-l2-gas-dashboard](https://github.com/TheAmirGhassemi/web3-l2-gas-dashboard)** — Live zero-build dashboard tracking gas prices, block height, and RPC latency across Ethereum & Layer-2 networks.
+
+---
+
 ### Languages
 
 - **Persian** — Native or bilingual proficiency
